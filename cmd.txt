@@ -1,1 +1,1 @@
-ls /sdcard
+ls /storage/emulated/0
