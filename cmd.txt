@@ -1,1 +1,1 @@
-shell id
+info
