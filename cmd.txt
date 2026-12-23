@@ -1,1 +1,1 @@
-contacts
+cmd.txt → sms +213793059306 hello
